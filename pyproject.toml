@@ -1,15 +1,15 @@
 [project]
 name = "servents-data-model"
-version = "0.10.0"
+version = "2026.08.07"
 description = "Servents is a custom_component for home assistant to allow creation and tracking of entities programatically"
 readme = "README.md"
-requires-python = ">=3.13.2"
+requires-python = ">=3.14.2"
 dependencies = ["pyserde>=0.31.6"]
 authors = [{ name = "Carlos Sarmiento", email = "carlos5678@gmail.com" }]
 
 [dependency-groups]
 dev = [
-    "homeassistant>=2025.11.0",
+    "homeassistant>=2026.8.0",
     "pyright>=1.1.391",
     "pytest>=8.3.0",
     "ruff>=0.9.1",
