@@ -1607,8 +1607,8 @@ wheels = [
 
 [[package]]
 name = "pyserde"
-version = "0.31.6"
-source = { registry = "https://pypi.org/simple" }
+version = "0.32.1"
+source = { url = "https://git.oripoto.pw/forkful/pyserde/archive/v0.32.1-oe1.tar.gz" }
 dependencies = [
     { name = "beartype" },
     { name = "casefy" },
@@ -1617,10 +1617,34 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspect" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d6/d6/4c377a4bcaffccc77ad2a8d69fbf795958f5beb6744743de51008d1b72d0/pyserde-0.31.6.tar.gz", hash = "sha256:f4b8e3d3630fcb65600b17b1758735115e9685524b620d7fe7685d565f48106a", size = 524776, upload-time = "2026-06-29T17:51:50.297Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/99/b13a43ac0ee0eeae3604629e4dda969243d68a569a9d6182aedf8d63d196/pyserde-0.31.6-py3-none-any.whl", hash = "sha256:c82003bb98f370edd9b1df76ee236fcd353d77979d42956b8fcac1c0518aebdf", size = 51957, upload-time = "2026-06-29T17:51:48.989Z" },
+sdist = { hash = "sha256:06e823af19da2f98924fc294c9fcfbde67f526a8ee265b96a358a24cf0b1922d" }
+
+[package.metadata]
+requires-dist = [
+    { name = "beartype", specifier = ">=0.18.4" },
+    { name = "casefy" },
+    { name = "jaxtyping", marker = "extra == 'all'" },
+    { name = "jaxtyping", marker = "extra == 'jaxtyping'" },
+    { name = "jinja2" },
+    { name = "msgpack", marker = "extra == 'all'" },
+    { name = "msgpack", marker = "extra == 'msgpack'" },
+    { name = "numpy", marker = "extra == 'all'", specifier = ">1.22.0,<3.0.0" },
+    { name = "numpy", marker = "extra == 'numpy'", specifier = ">1.22.0,<3.0.0" },
+    { name = "orjson", marker = "extra == 'all'" },
+    { name = "orjson", marker = "extra == 'orjson'" },
+    { name = "plum-dispatch", specifier = ">=2.3" },
+    { name = "pyyaml", marker = "extra == 'all'" },
+    { name = "pyyaml", marker = "extra == 'yaml'" },
+    { name = "sqlalchemy", marker = "extra == 'all'", specifier = ">2" },
+    { name = "sqlalchemy", marker = "extra == 'sqlalchemy'", specifier = ">2" },
+    { name = "tomli", marker = "python_full_version < '3.11' and extra == 'all'" },
+    { name = "tomli", marker = "python_full_version < '3.11' and extra == 'toml'" },
+    { name = "tomli-w", marker = "extra == 'all'" },
+    { name = "tomli-w", marker = "extra == 'toml'" },
+    { name = "typing-extensions", specifier = ">=4.1.0,<4.17.0" },
+    { name = "typing-inspect", specifier = ">=0.4.0" },
 ]
+provides-extras = ["msgpack", "toml", "yaml", "numpy", "jaxtyping", "orjson", "sqlalchemy", "all"]
 
 [[package]]
 name = "pytest"
@@ -1825,7 +1849,7 @@ wheels = [
 
 [[package]]
 name = "servents-data-model"
-version = "2026.8.7"
+version = "2026.9.3"
 source = { virtual = "." }
 dependencies = [
     { name = "pyserde" },
@@ -1840,7 +1864,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "pyserde", specifier = ">=0.31.6" }]
+requires-dist = [{ name = "pyserde", url = "https://git.oripoto.pw/forkful/pyserde/archive/v0.32.1-oe1.tar.gz" }]
 
 [package.metadata.requires-dev]
 dev = [
