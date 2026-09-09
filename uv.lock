@@ -1607,8 +1607,8 @@ wheels = [
 
 [[package]]
 name = "pyserde"
-version = "0.32.1"
-source = { url = "https://git.oripoto.pw/forkful/pyserde/archive/v0.32.1-oe1.tar.gz" }
+version = "0.32.2"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beartype" },
     { name = "casefy" },
@@ -1617,34 +1617,10 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspect" },
 ]
-sdist = { hash = "sha256:06e823af19da2f98924fc294c9fcfbde67f526a8ee265b96a358a24cf0b1922d" }
-
-[package.metadata]
-requires-dist = [
-    { name = "beartype", specifier = ">=0.18.4" },
-    { name = "casefy" },
-    { name = "jaxtyping", marker = "extra == 'all'" },
-    { name = "jaxtyping", marker = "extra == 'jaxtyping'" },
-    { name = "jinja2" },
-    { name = "msgpack", marker = "extra == 'all'" },
-    { name = "msgpack", marker = "extra == 'msgpack'" },
-    { name = "numpy", marker = "extra == 'all'", specifier = ">1.22.0,<3.0.0" },
-    { name = "numpy", marker = "extra == 'numpy'", specifier = ">1.22.0,<3.0.0" },
-    { name = "orjson", marker = "extra == 'all'" },
-    { name = "orjson", marker = "extra == 'orjson'" },
-    { name = "plum-dispatch", specifier = ">=2.3" },
-    { name = "pyyaml", marker = "extra == 'all'" },
-    { name = "pyyaml", marker = "extra == 'yaml'" },
-    { name = "sqlalchemy", marker = "extra == 'all'", specifier = ">2" },
-    { name = "sqlalchemy", marker = "extra == 'sqlalchemy'", specifier = ">2" },
-    { name = "tomli", marker = "python_full_version < '3.11' and extra == 'all'" },
-    { name = "tomli", marker = "python_full_version < '3.11' and extra == 'toml'" },
-    { name = "tomli-w", marker = "extra == 'all'" },
-    { name = "tomli-w", marker = "extra == 'toml'" },
-    { name = "typing-extensions", specifier = ">=4.1.0,<4.17.0" },
-    { name = "typing-inspect", specifier = ">=0.4.0" },
+sdist = { url = "https://files.pythonhosted.org/packages/4c/e5/3fe21974414be3fbf3c08fd3af8a6ab7429275d4d24ac0b05d46ffd3cc63/pyserde-0.32.2.tar.gz", hash = "sha256:9437ef97b83079ae695507e5b8b40e8105d2a96e483f80d87b58e73250b5be3a", size = 529353, upload-time = "2026-09-07T18:02:47.296Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/15/c4/d828b926ba84ddc624055550ffa4342956a1cf073cb6cc1b4f9e0cfe6444/pyserde-0.32.2-py3-none-any.whl", hash = "sha256:6e74e57839f7b5e4cb23bb2f080fd3bb0550d2a45ff3b20a0fa95e141d49cd85", size = 52929, upload-time = "2026-09-07T18:02:46.09Z" },
 ]
-provides-extras = ["msgpack", "toml", "yaml", "numpy", "jaxtyping", "orjson", "sqlalchemy", "all"]
 
 [[package]]
 name = "pytest"
@@ -1849,7 +1825,7 @@ wheels = [
 
 [[package]]
 name = "servents-data-model"
-version = "2026.9.3"
+version = "2026.9.9"
 source = { virtual = "." }
 dependencies = [
     { name = "pyserde" },
@@ -1864,7 +1840,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "pyserde", url = "https://git.oripoto.pw/forkful/pyserde/archive/v0.32.1-oe1.tar.gz" }]
+requires-dist = [{ name = "pyserde", specifier = ">=0.32.2" }]
 
 [package.metadata.requires-dev]
 dev = [

@@ -1,15 +1,10 @@
 [project]
 name = "servents-data-model"
-version = "2026.09.03"
+version = "2026.09.09"
 description = "Servents is a custom_component for home assistant to allow creation and tracking of entities programatically"
 readme = "README.md"
 requires-python = ">=3.14.2"
-dependencies = [
-    # Pinned to the Oripoto fork: every released pyserde (through 0.32.1) caps
-    # typing-extensions<4.16.0, which HA 2026.9.0+ (>=4.16.0) cannot satisfy.
-    # The fork relaxes the pin (upstream PR #788); re-point to PyPI when it ships.
-    "pyserde @ https://git.oripoto.pw/forkful/pyserde/archive/v0.32.1-oe1.tar.gz",
-]
+dependencies = ["pyserde>=0.32.2"]
 authors = [{ name = "Carlos Sarmiento", email = "carlos5678@gmail.com" }]
 
 [dependency-groups]
