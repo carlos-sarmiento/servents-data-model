@@ -11,7 +11,7 @@ authors = [{ name = "Carlos Sarmiento", email = "carlos5678@gmail.com" }]
 dev = [
     "homeassistant>=2026.8.0",
     "pyright>=1.1.391",
-    "pytest>=8.3.0",
+    "pytest>=9.0.3",
     "ruff>=0.9.1",
     # orjson has unpatched heap overflows (CVE-2026-120506, CVE-2026-120505); the
     # meteorjson-orjson shim serves every "import orjson" (Home Assistant's included)
