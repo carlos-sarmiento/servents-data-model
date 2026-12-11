@@ -13,6 +13,10 @@ dev = [
     "pyright>=1.1.391",
     "pytest>=8.3.0",
     "ruff>=0.9.1",
+    # orjson has unpatched heap overflows (CVE-2026-120506, CVE-2026-120505); the
+    # meteorjson-orjson shim serves every "import orjson" (Home Assistant's included)
+    # from meteorjson, and [tool.uv] keeps upstream orjson out of the environment.
+    "meteorjson[orjson]>=3.13.0",
 ]
 
 [tool.pyright]
@@ -28,3 +32,6 @@ line-length = 120
 
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F", "W"]
+
+[tool.uv]
+exclude-dependencies = ["orjson"]
