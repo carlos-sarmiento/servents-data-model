@@ -9,7 +9,7 @@ authors = [{ name = "Carlos Sarmiento", email = "carlos5678@gmail.com" }]
 
 [dependency-groups]
 dev = [
-    "homeassistant>=2026.8.0",
+    "homeassistant>=2026.12.1",
     "pyright>=1.1.391",
     "pytest>=9.0.3",
     "ruff>=0.9.1",
