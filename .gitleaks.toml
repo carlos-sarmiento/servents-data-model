@@ -1,0 +1,5 @@
+# gitleaks configuration: the default rules, with no allowlisted paths.
+# Add an allowlist entry only for the exact path of a reviewed synthetic test
+# fixture or a confirmed false positive.
+[extend]
+useDefault = true

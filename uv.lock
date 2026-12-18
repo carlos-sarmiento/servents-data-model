@@ -2012,7 +2012,7 @@ wheels = [
 [[package]]
 name = "servents-data-model"
 version = "2026.9.9"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "pyserde" },
 ]

@@ -6,6 +6,21 @@ readme = "README.md"
 requires-python = ">=3.14.2"
 dependencies = ["pyserde>=0.32.2"]
 authors = [{ name = "Carlos Sarmiento", email = "carlos5678@gmail.com" }]
+license = "LGPL-3.0-or-later"
+license-files = ["COPYING", "COPYING.LESSER"]
+
+[project.urls]
+Homepage = "https://github.com/carlos-sarmiento/servents-data-model"
+Source = "https://github.com/carlos-sarmiento/servents-data-model"
+Issues = "https://github.com/carlos-sarmiento/servents-data-model/issues"
+
+[build-system]
+# PEP 639 licence metadata (license / license-files) needs setuptools 77 or newer.
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["servents*"]
 
 [dependency-groups]
 dev = [
